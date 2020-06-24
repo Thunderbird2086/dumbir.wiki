@@ -1,4 +1,4 @@
 Supported Entities
-- climate
-- media_player
-- light
+- [climate](climate)
+- [media_player](media_player)
+- [light](light)
