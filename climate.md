@@ -50,6 +50,8 @@ operations:
       fan_modes:
         - Auto
 ```
+In the example above, `Dry` operation displays only one `fan_modes` of `Auto` and `Heat` operation does two `swing_modes` of `High` and `Low`.
+
 ### commands
 This section is a collection of IR codes.  Two possible structures are show below. Please note that these are pseudo yaml file.
 1. Without Swing mode
