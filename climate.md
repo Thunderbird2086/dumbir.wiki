@@ -60,6 +60,10 @@ This section is a collection of IR codes.  Two possible structures are show belo
      <one of operations>:
        <one of fan modes>:
          <one of temperatures>: <a relevant IR code>
+     ...
+     power:
+       command_off: <ir code for off>
+       command_idle: <ir code for idle>
    ````
 1. With Swing mode
    ```
@@ -68,4 +72,8 @@ This section is a collection of IR codes.  Two possible structures are show belo
        <one of fan modes>:
          <one of swing modes>:
            <one of temperatures>: <a relevant IR code>
+     ...
+     power:
+       command_off: <ir code for off>
+       command_idle: <ir code for idle>
    ````
