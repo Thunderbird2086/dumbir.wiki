@@ -1,4 +1,4 @@
 **Supported Entities**
-- [[climate|climate]]
+- [[Climate Entity|Climate Entity]]
 - [[media_player|media_player]]
 - [[light|light]]
