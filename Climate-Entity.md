@@ -1,5 +1,5 @@
 ## yaml file structure
-dumbIR uses yaml as definition file, and it consists of four parts at least: `temperature`, `fan_modes`, `operations`, and `commands`.  Optionally, we can add `swing_modes`.
+dumbIR uses yaml as configuration/definition file, and it consists of four parts at least: `temperature`, `fan_modes`, `operations`, and `commands`.  Optionally, we can add `swing_modes`.
 ### temperature
 It defines minimum and maximum temperature along with precision.  If precision is omitted, precision of `1` will be used. 
 ```
@@ -53,7 +53,7 @@ operations:
 In the example above, `Dry` operation displays only one `fan_modes` of `Auto` and `Heat` operation does two `swing_modes` of `High` and `Low`.
 
 ### commands
-This section is a collection of IR codes.  Two possible structures are show below. Please note that these are pseudo yaml file.
+This section is a collection of IR codes.  Two possible structures are shown below. Please note that these are pseudo yaml file.
 1. Without Swing mode
    ```
    commands:
